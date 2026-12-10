@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AliPayBD" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/brand_primary</item>
+        <item name="colorOnPrimary">@color/brand_on_primary_container</item>
+        <item name="colorPrimaryContainer">@color/brand_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/brand_on_primary_container</item>
+
+        <item name="colorSecondary">@color/brand_accent</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="colorSecondaryContainer">@color/brand_accent_container</item>
+        <item name="colorOnSecondaryContainer">@color/brand_on_accent_container</item>
+
+        <item name="android:colorBackground">@color/bg_screen</item>
+        <item name="colorSurface">@color/surface_card</item>
+        <item name="colorSurfaceVariant">@color/surface_elevated</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorOutline">@color/surface_stroke</item>
+
+        <item name="android:statusBarColor">@color/bg_screen</item>
+        <item name="android:navigationBarColor">@color/nav_bar_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+
+        <item name="materialCardViewStyle">@style/Widget.AliPayBD.CardView</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.AliPayBD.BottomSheet</item>
+    </style>
+
+    <!-- Dark Mode Color Overlays -->
+    <style name="ThemeOverlay.AliPayBD.Lavender" parent="">
+        <item name="colorPrimary">#818CF8</item>
+        <item name="colorOnPrimary">#1E1B4B</item>
+        <item name="colorPrimaryContainer">#23205C</item>
+        <item name="colorOnPrimaryContainer">#E0E7FF</item>
+        <item name="colorSecondary">#A5B4FC</item>
+        <item name="colorSecondaryContainer">#1E1B4B</item>
+        <item name="colorOnSecondaryContainer">#E0E7FF</item>
+        <item name="android:colorBackground">#0B0D18</item>
+    </style>
+
+    <style name="ThemeOverlay.AliPayBD.Ocean" parent="">
+        <item name="colorPrimary">#38BDF8</item>
+        <item name="colorOnPrimary">#082F49</item>
+        <item name="colorPrimaryContainer">#0C3652</item>
+        <item name="colorOnPrimaryContainer">#E0F2FE</item>
+        <item name="colorSecondary">#22D3EE</item>
+        <item name="colorSecondaryContainer">#083344</item>
+        <item name="colorOnSecondaryContainer">#CFFAFE</item>
+        <item name="android:colorBackground">#081018</item>
+    </style>
+
+    <style name="ThemeOverlay.AliPayBD.Indigo" parent="">
+        <item name="colorPrimary">#818CF8</item>
+        <item name="colorOnPrimary">#1E1B4B</item>
+        <item name="colorPrimaryContainer">#23205C</item>
+        <item name="colorOnPrimaryContainer">#E0E7FF</item>
+        <item name="colorSecondary">#F472B6</item>
+        <item name="colorSecondaryContainer">#500724</item>
+        <item name="colorOnSecondaryContainer">#FCE7F3</item>
+        <item name="android:colorBackground">#0B0C1A</item>
+    </style>
+
+    <style name="ThemeOverlay.AliPayBD.Sunset" parent="">
+        <item name="colorPrimary">#FB923C</item>
+        <item name="colorOnPrimary">#431407</item>
+        <item name="colorPrimaryContainer">#4A1D0B</item>
+        <item name="colorOnPrimaryContainer">#FFEDD5</item>
+        <item name="colorSecondary">#FBBF24</item>
+        <item name="colorSecondaryContainer">#451A03</item>
+        <item name="colorOnSecondaryContainer">#FEF3C7</item>
+        <item name="android:colorBackground">#160E0B</item>
+    </style>
+
+    <style name="ThemeOverlay.AliPayBD.Crimson" parent="">
+        <item name="colorPrimary">#FB7185</item>
+        <item name="colorOnPrimary">#4C0519</item>
+        <item name="colorPrimaryContainer">#4C0D21</item>
+        <item name="colorOnPrimaryContainer">#FFE4E6</item>
+        <item name="colorSecondary">#FBBF24</item>
+        <item name="colorSecondaryContainer">#451A03</item>
+        <item name="colorOnSecondaryContainer">#FEF3C7</item>
+        <item name="android:colorBackground">#170B10</item>
+    </style>
+
+    <style name="ThemeOverlay.AliPayBD.Violet" parent="">
+        <item name="colorPrimary">#C084FC</item>
+        <item name="colorOnPrimary">#3B0764</item>
+        <item name="colorPrimaryContainer">#3B1563</item>
+        <item name="colorOnPrimaryContainer">#F3E8FF</item>
+        <item name="colorSecondary">#F472B6</item>
+        <item name="colorSecondaryContainer">#500724</item>
+        <item name="colorOnSecondaryContainer">#FCE7F3</item>
+        <item name="android:colorBackground">#110B18</item>
+    </style>
+</resources>

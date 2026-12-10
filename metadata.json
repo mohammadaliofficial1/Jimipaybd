@@ -1,0 +1,6 @@
+{
+  "name": "Ali Pay BD",
+  "description": "SMS-based payment collection and device monitoring app for Ali Pay BD merchants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

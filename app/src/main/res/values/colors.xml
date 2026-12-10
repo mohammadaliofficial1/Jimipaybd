@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Palette: Soft Ice-White & Pastel Lavender (Zero Green) -->
+    <color name="brand_primary">#5B63F5</color>
+    <color name="brand_primary_dark">#4338CA</color>
+    <color name="brand_teal">#6366F1</color>
+    <color name="brand_teal_light">#818CF8</color>
+    <color name="brand_primary_container">#EAEDFF</color>
+    <color name="brand_on_primary_container">#1E1B4B</color>
+
+    <color name="brand_accent">#6366F1</color>
+    <color name="brand_accent_container">#E0E7FF</color>
+    <color name="brand_on_accent_container">#1E1B4B</color>
+
+    <!-- Surfaces & Text (Matches Screenshot White-to-Soft-Lavender Light Aesthetic) -->
+    <color name="bg_screen">#F7F8FD</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_elevated">#F4F6FF</color>
+    <color name="surface_stroke">#E5E9F7</color>
+    <color name="surface_chip">#EEF1FC</color>
+
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_muted">#64748B</color>
+    <color name="text_on_gradient">#0F172A</color>
+    <color name="text_on_gradient_muted">#475569</color>
+
+    <!-- Semantic Status (Crisp Blue Online - No Green on Dashboard) -->
+    <color name="status_online">#2563EB</color>
+    <color name="status_online_bg">#E8EEFF</color>
+    <color name="status_offline">#DC2626</color>
+    <color name="status_offline_bg">#FEE2E2</color>
+    <color name="status_pending">#D97706</color>
+    <color name="status_pending_bg">#FEF3C7</color>
+    <color name="status_queued">#0284C7</color>
+    <color name="status_queued_bg">#E0F2FE</color>
+
+    <color name="shimmer_base">#E6EAFA</color>
+    <color name="shimmer_highlight">#F8F9FF</color>
+    <color name="nav_bar_bg">#FFFFFF</color>
+    <color name="nav_indicator">#EAEDFF</color>
+
+    <!-- Standard Colors -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

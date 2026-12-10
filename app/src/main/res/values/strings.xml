@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ali Pay BD</string>
+    <string name="app_tagline">Automated SMS Payment Collection &amp; Live Monitor</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_messages">Messages</string>
+    <string name="nav_add">Add</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Status Pills -->
+    <string name="status_connected">Connected</string>
+    <string name="status_offline">Offline</string>
+    <string name="status_queued">Queued</string>
+    <string name="status_synced">Synced</string>
+    <string name="status_failed">Failed</string>
+    <string name="status_pending">Pending</string>
+    <string name="status_completed">Completed</string>
+
+    <!-- Login -->
+    <string name="login_title">Merchant Sign In</string>
+    <string name="login_subtitle">Connect your device to Ali Pay BD portal</string>
+    <string name="hint_email">Email Address</string>
+    <string name="hint_device_key">Device Key</string>
+    <string name="btn_connect">Connect Device</string>
+    <string name="btn_connecting">Connecting…</string>
+    <string name="btn_paste">Paste</string>
+    <string name="link_get_key">Get your Device Key at alipaybd.site</string>
+    <string name="developed_by_mohammad_ali">Developed by Mohammad Ali</string>
+    <string name="error_invalid_email">Please enter a valid email address</string>
+    <string name="error_empty_key">Please enter your device key</string>
+
+    <!-- Server Error Messages -->
+    <string name="err_server_connect_failed">Invalid email or device key. Please check your credentials.</string>
+    <string name="err_key_expired">Your plan or device key has expired. Please renew on alipaybd.site.</string>
+    <string name="err_different_device">This key is already bound to a different device.</string>
+    <string name="err_server_generic">Server error, please try again.</string>
+    <string name="err_network_unavailable">No internet connection. Saved to offline queue.</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_greeting">Merchant</string>
+    <string name="sync_now">Sync Now</string>
+    <string name="syncing">Syncing…</string>
+    <string name="synced_success">Synced!</string>
+    <string name="label_battery">Battery</string>
+    <string name="label_network">Network</string>
+    <string name="label_location">Location</string>
+    <string name="label_last_sync">Last Sync</string>
+    <string name="label_pending">Pending</string>
+    <string name="label_completed_today">Completed</string>
+    <string name="label_total_today">Today (৳)</string>
+    <string name="label_queued_failed">Queued</string>
+    <string name="label_daily_summary">Today\'s Breakdown</string>
+    <string name="label_recent_activity">Recent Activity</string>
+    <string name="btn_view_all">View All</string>
+    <string name="location_unavailable">Location unavailable</string>
+    <string name="never_synced">Not synced yet</string>
+    <string name="empty_recent">No payment SMS received yet</string>
+    <string name="edit_name_title">Your Display Name</string>
+    <string name="hint_display_name">Enter your name or shop name</string>
+    <string name="btn_save">Save</string>
+    <string name="toggle_theme">Switch Light or Dark Theme</string>
+
+    <!-- Messages -->
+    <string name="search_messages_hint">Search TrxID, sender, or amount…</string>
+    <string name="filter_all">All</string>
+    <string name="empty_pending_title">No Pending Payments</string>
+    <string name="empty_pending_subtitle">Incoming payment SMS from supported providers will appear here automatically.</string>
+    <string name="empty_completed_title">No Completed Payments</string>
+    <string name="empty_completed_subtitle">Confirmed and manually added payments appear here.</string>
+    <string name="action_confirm">Confirm &amp; Send</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_undo">Undo</string>
+    <string name="msg_deleted">Message removed</string>
+    <string name="msg_confirmed">Payment confirmed and queued for sync</string>
+    <string name="copy_trx_id">Copy TrxID</string>
+    <string name="share_tx">Share</string>
+    <string name="trx_copied">TrxID copied to clipboard</string>
+
+    <!-- Manual Add -->
+    <string name="manual_add_title">Manual Payment Entry</string>
+    <string name="manual_add_subtitle">Enter fields manually or paste a full payment SMS</string>
+    <string name="mode_manual_fields">Manual Fields</string>
+    <string name="mode_full_sms">Full SMS</string>
+    <string name="hint_payment_method">Payment Method</string>
+    <string name="hint_custom_address">Custom Sender Address</string>
+    <string name="hint_phone">Sender Phone (Optional, 01XXXXXXXXX)</string>
+    <string name="hint_trx_id">Transaction ID (Required)</string>
+    <string name="hint_amount">Amount in BDT (৳)</string>
+    <string name="hint_note">Note (Optional)</string>
+    <string name="hint_full_sms">Paste full payment SMS message here…</string>
+    <string name="paste_sms">Paste SMS</string>
+    <string name="detected_preview_title">Auto-Detected from SMS</string>
+    <string name="detected_none">Not detected</string>
+    <string name="btn_submit_payment">Submit Payment</string>
+    <string name="err_invalid_phone">Enter a valid 11-digit BD mobile number (e.g. 017XXXXXXXX)</string>
+    <string name="err_trx_required">Transaction ID is required</string>
+    <string name="err_amount_required">Enter a valid amount greater than 0</string>
+    <string name="err_duplicate_trx">This Transaction ID already exists locally</string>
+    <string name="err_custom_address_required">Please enter the custom sender address</string>
+    <string name="err_full_sms_required">Please enter or paste the full SMS message</string>
+    <string name="err_full_sms_unrecognized">Could not detect Amount or TrxID from this message</string>
+    <string name="manual_success_title">Payment Saved</string>
+
+    <!-- Settings -->
+    <string name="settings_account">Connected Account</string>
+    <string name="settings_permissions">Device Permissions</string>
+    <string name="settings_preferences">Preferences</string>
+    <string name="settings_actions">Sync &amp; Maintenance</string>
+    <string name="settings_sync_interval">Auto-Sync Heartbeat Interval</string>
+    <string name="settings_sound">Notification Sound on New Payment</string>
+    <string name="settings_dark_mode">Appearance Mode</string>
+    <string name="settings_light_color">Light Mode Color</string>
+    <string name="settings_dark_color">Dark Mode Color</string>
+    <string name="color_saved_for_light">Light mode color saved</string>
+    <string name="color_saved_for_dark">Dark mode color saved</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_sync_queue">Sync Queued Items Now</string>
+    <string name="btn_clear_completed">Clear Completed History</string>
+    <string name="btn_logout">Logout</string>
+    <string name="btn_fix">Fix</string>
+    <string name="perm_granted">Granted</string>
+    <string name="perm_missing">Action Needed</string>
+    <string name="oem_battery_tip_title">Keep Background Service Alive</string>
+    <string name="oem_battery_tip_body">On Xiaomi, Oppo, Vivo, or Samsung devices, disable battery optimization and enable Auto-Start so SMS collection never pauses.</string>
+
+    <!-- Permissions Rationale -->
+    <string name="perm_allow">Allow</string>
+    <string name="perm_open_settings">Open Settings</string>
+    <string name="perm_not_now">Not Now</string>
+    <string name="perm_sms_title">SMS Access Required</string>
+    <string name="perm_sms_desc">Allows Ali Pay BD to automatically read incoming bKash, Nagad, and bank payment confirmations.</string>
+    <string name="perm_location_title">Location Access</string>
+    <string name="perm_location_desc">Includes device coordinates in heartbeat telemetry so your merchant portal stays verified.</string>
+    <string name="perm_notif_title">Notifications</string>
+    <string name="perm_notif_desc">Displays a foreground service status indicator and instant payment alerts.</string>
+
+    <!-- Notifications & Service -->
+    <string name="service_notification_title">PaySMS is running</string>
+    <string name="service_notification_text">Monitoring payment SMS &amp; device status</string>
+    <string name="channel_service_name">PaySMS Monitor Service</string>
+    <string name="channel_payment_name">Payment Alerts</string>
+
+    <!-- Expired Session -->
+    <string name="session_expired_title">Device Key Expired</string>
+    <string name="session_expired_message">Your key is expired or inactive. Please renew your plan and sign in again.</string>
+    <string name="btn_relogin">Re-login</string>
+
+    <!-- Logout Dialog -->
+    <string name="logout_confirm_title">Disconnect Device?</string>
+    <string name="logout_confirm_msg">This stops background SMS monitoring and clears your local session.</string>
+    <string name="clear_confirm_title">Clear Completed History?</string>
+    <string name="clear_confirm_msg">Removes all locally stored completed transactions. Pending or unsynced items are kept.</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+</resources>
